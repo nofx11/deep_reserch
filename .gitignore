@@ -1,0 +1,13 @@
+.env
+*.csv
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.DS_Store
+.pytest_cache/
+*.vscode
+*.ipynb
+
+# exception to the rule
+.env.*
+!.env.dist
+!/me/.gitkeep

@@ -1,0 +1,4 @@
+dotenv==0.9.9
+openai-agents==0.2.4
+gradio==5.37.0
+gspread==6.2.1
